@@ -10,7 +10,7 @@ for s in range(32):
    t=x*4+y//2;S[s].append((a,t));x+=a;y+=b
    if 0<=x<8 and 0<=y<8:P[s].append((a,t,x*4+y//2))
 M=(-1,8,4,8,1,1,1,0,2,6,6,3,6,9,9,5,9,13,13,10,15,18,18,14,21,22,22,22,0,0,0,-1)
-TT={};KL=[0]*256;ND=[0];AB=[0];LM=[20000]
+TT={};KL=[0]*256;ND=[0];AB=[0];LM=[22000]
 def D(k,v):return(1,-1)if k else(1,)if v==0 else(-1,)
 def T(p,b):
  try:
@@ -115,9 +115,9 @@ def W(B,C,K,v,q,a,b,n,d,al,be,y):
 def CH(B,C,K,v,q,a,b,n):
  o=G(B,C,K,v)
  if len(o)==1:return o[0]
- ND[0]=0;AB[0]=0;LM[0]=20000
+ ND[0]=0;AB[0]=0;LM[0]=22000
  k=B|C<<32|K<<64|v<<96|q<<97
- for d in range(1,12):
+ for d in range(1,13):
   W(B,C,K,v,q,a,b,n,d,-1e9,1e9,0)
   if AB[0]:break
  e=TT.get(k)
